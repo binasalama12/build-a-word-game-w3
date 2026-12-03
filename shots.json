@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=howto&seed=33" },
+  { "name": "2-action.jpg", "query": "?shot=play&seed=33" },
+  { "name": "3-escalation.jpg", "query": "?shot=rush&seed=33" },
+  { "name": "4-finish.jpg", "query": "?shot=over&seed=33" }
+]
